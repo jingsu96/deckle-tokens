@@ -1,4 +1,7 @@
-# Config
+---
+title: Config
+description: Every option in deckle.config.ts.
+---
 
 deckle looks for `deckle.config.ts`, `.mts`, `.js` or `.mjs` in the folder you run it from, or the file given with `--config`. Paths in the config are relative to the config file.
 
@@ -30,7 +33,7 @@ Where the output files go. `deckle build --out <dir>` overrides it.
 
 `string`, default `'dev.deckle'`
 
-The reverse-domain key deckle reads in `$extensions`. Use your own, such as `com.example.tokens`. See [extensions](../guide/tokens#extensions).
+The reverse-domain key deckle reads in `$extensions`. Use your own, such as `com.example.tokens`. See [extensions](/guide/tokens#extensions).
 
 ## prefix
 
@@ -59,7 +62,7 @@ Set any to `'off'`.
 
 `{ selector?: string } | false`, default `{ selector: '[data-theme]' }`
 
-The selector under which tokens that depend on a themeable token are declared again. `false` writes no theme block. See [Themes and contexts](../guide/themes-and-contexts).
+The selector under which tokens that depend on a themeable token are declared again. `false` writes no theme block. See [Themes and contexts](/guide/themes-and-contexts).
 
 ## modifiers
 
@@ -79,7 +82,7 @@ modifiers: {
 
 `{ group?: string } | false`, default `false`
 
-Turns on [type roles](../guide/tokens#type-roles): a `font` shorthand for each `<group>.<role>`. `{}` uses the group `type`.
+Turns on [type roles](/guide/tokens#type-roles): a `font` shorthand for each `<group>.<role>`. `{}` uses the group `type`.
 
 ## media
 
@@ -99,7 +102,7 @@ media: {
 
 `{ fg: string; bg: string | string[]; min: number }[]`, default `[]`
 
-Colour pairs checked at build time, in every context. See [Contrast checks](../guide/contrast).
+Colour pairs checked at build time, in every context. See [Contrast checks](/guide/contrast).
 
 ## paper
 
@@ -124,7 +127,7 @@ paper: {
 },
 ```
 
-See [which tokens go to Paper](../guide/paper-sync#which-tokens-go-to-paper).
+See [which tokens go to Paper](/guide/paper-sync#which-tokens-go-to-paper).
 
 ## Environment variables
 

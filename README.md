@@ -16,9 +16,9 @@
 
 <p align="center">
   <a href="https://jingsu96.github.io/deckle-tokens/">Docs</a> ·
-  <a href="https://jingsu96.github.io/deckle-tokens/guide/getting-started">Getting started</a> ·
-  <a href="https://jingsu96.github.io/deckle-tokens/guide/paper-sync">Paper sync</a> ·
-  <a href="https://jingsu96.github.io/deckle-tokens/reference/config">Config</a>
+  <a href="https://jingsu96.github.io/deckle-tokens/guide/getting-started/">Getting started</a> ·
+  <a href="https://jingsu96.github.io/deckle-tokens/guide/paper-sync/">Paper sync</a> ·
+  <a href="https://jingsu96.github.io/deckle-tokens/reference/config/">Config</a>
 </p>
 
 ---
@@ -93,7 +93,7 @@ export default defineConfig({
 });
 ```
 
-Every option is in the [config reference](https://jingsu96.github.io/deckle-tokens/reference/config).
+Every option is in the [config reference](https://jingsu96.github.io/deckle-tokens/reference/config/).
 
 ## Commands
 
@@ -116,7 +116,7 @@ Every option is in the [config reference](https://jingsu96.github.io/deckle-toke
 
 Each token is compared three ways: the code, Paper, and `paper.lock.json` from the last sync. If only the code changed, `push` sends it. If only Paper changed, `pull` writes it into the right token file. If both changed, deckle stops and shows all three values so a person decides.
 
-New tokens made in Paper land in an inbox file for someone to place. A one-time rename list renames old Paper tokens in place, so designs bound to them stay bound. Read more in the [Paper sync guide](https://jingsu96.github.io/deckle-tokens/guide/paper-sync).
+New tokens made in Paper land in an inbox file for someone to place. A one-time rename list renames old Paper tokens in place, so designs bound to them stay bound. Read more in the [Paper sync guide](https://jingsu96.github.io/deckle-tokens/guide/paper-sync/).
 
 ## Limits
 
@@ -125,7 +125,7 @@ New tokens made in Paper land in an inbox file for someone to place. A one-time 
 - The sync needs the Paper desktop app running on the same machine.
 - Colours pulled from Paper must be hex.
 
-More in [Limits](https://jingsu96.github.io/deckle-tokens/guide/limits).
+More in [Limits](https://jingsu96.github.io/deckle-tokens/guide/limits/).
 
 ## Library
 
@@ -136,7 +136,7 @@ import { postcssPreset } from 'deckle-tokens/postcss';
 import { assertContrast, readManifest } from 'deckle-tokens/contrast';
 ```
 
-See the [API reference](https://jingsu96.github.io/deckle-tokens/reference/api).
+See the [API reference](https://jingsu96.github.io/deckle-tokens/reference/api/).
 
 ## Contributing
 

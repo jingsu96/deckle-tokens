@@ -1,0 +1,6 @@
+{
+	"title": "Reference",
+	"description": "Config, CLI, API and output",
+	"root": true,
+	"pages": ["config", "cli", "api", "output"]
+}

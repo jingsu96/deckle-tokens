@@ -1,0 +1,18 @@
+{
+	"title": "Guide",
+	"description": "Learn deckle",
+	"root": true,
+	"pages": [
+		"---Introduction---",
+		"why",
+		"getting-started",
+		"---Guides---",
+		"tokens",
+		"themes-and-contexts",
+		"paper-sync",
+		"lint-and-postcss",
+		"contrast",
+		"adopting",
+		"limits"
+	]
+}

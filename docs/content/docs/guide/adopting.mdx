@@ -1,11 +1,14 @@
-# Adopting deckle
+---
+title: Adopting deckle
+description: Move an existing project, token files or Paper sync onto deckle.
+---
 
 How to move an existing project onto deckle, whether it has DTCG files already or something else.
 
 ## From DTCG files and Style Dictionary
 
 1. Install deckle and remove your own build script for tokens.
-2. Write a resolver if you don’t have one, listing your files in sets. Name the sets after your tiers, or map them with [`tiers`](../reference/config#tiers).
+2. Write a resolver if you don’t have one, listing your files in sets. Name the sets after your tiers, or map them with [`tiers`](/reference/config#tiers).
 3. Write `deckle.config.ts`:
 
 ```ts
@@ -28,7 +31,7 @@ If your token files already use a key in `$extensions` (say `app.example`), set 
 
 ## Your existing Paper sync
 
-If you already sync with Paper some other way, keep your lock file: deckle’s `paper.lock.json` stores `{ file, hash, tokens }`, where each token is `{ type, value, description? }` keyed by CSS name. Point [`paper.lock`](../reference/config#paper) at yours. Run `deckle paper status` first; it should report every token as matching.
+If you already sync with Paper some other way, keep your lock file: deckle’s `paper.lock.json` stores `{ file, hash, tokens }`, where each token is `{ type, value, description? }` keyed by CSS name. Point [`paper.lock`](/reference/config#paper) at yours. Run `deckle paper status` first; it should report every token as matching.
 
 ## A monorepo
 

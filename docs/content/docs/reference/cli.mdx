@@ -1,4 +1,7 @@
-# CLI
+---
+title: CLI
+description: The deckle command and its options.
+---
 
 ```
 deckle <command> [options]
@@ -19,7 +22,7 @@ Checks the tokens and writes `tokens.css`, `media.css`, `tokens.js`, `tokens.d.t
 | Option          | Meaning                                                      |
 | --------------- | ------------------------------------------------------------ |
 | `--watch`, `-w` | Build again whenever a file in the resolver’s folder changes |
-| `--out <dir>`   | Write here instead of [`outDir`](./config#outdir)            |
+| `--out <dir>`   | Write here instead of [`outDir`](/reference/config#outdir)            |
 
 When the tokens have problems, it lists every one:
 
@@ -32,7 +35,7 @@ Token problems:
 
 ## deckle paper status
 
-Builds the tokens, reads the Paper file and the lock, and lists what differs. Changes nothing. See [Syncing with Paper](../guide/paper-sync#status).
+Builds the tokens, reads the Paper file and the lock, and lists what differs. Changes nothing. See [Syncing with Paper](/guide/paper-sync#status).
 
 ## deckle paper push
 

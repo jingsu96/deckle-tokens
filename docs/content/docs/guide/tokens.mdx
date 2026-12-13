@@ -1,4 +1,7 @@
-# Writing tokens
+---
+title: Writing tokens
+description: Token files, the resolver, the three tiers, names, values and extensions.
+---
 
 ## Files and the resolver
 
@@ -42,7 +45,7 @@ Paths in `$ref` are relative to the resolver. deckle refuses a resolver whose `v
  radius.md  ───►   radius.control       ───►   button.radius
 ```
 
-A token’s tier is the name of the resolver set its file belongs to. By default the sets are called `base`, `semantic` and `component`; change the names with [`tiers`](../reference/config#tiers). Files in a modifier context, and sets with other names, count as semantic.
+A token’s tier is the name of the resolver set its file belongs to. By default the sets are called `base`, `semantic` and `component`; change the names with [`tiers`](/reference/config#tiers). Files in a modifier context, and sets with other names, count as semantic.
 
 The build stops, listing every problem at once, when:
 
@@ -50,13 +53,13 @@ The build stops, listing every problem at once, when:
 - a **component** colour points at a base colour, skipping the semantic tier;
 - a **semantic** token has no `$description`, and neither does its parent group.
 
-Each rule can be turned off with [`rules`](../reference/config#rules).
+Each rule can be turned off with [`rules`](/reference/config#rules).
 
 ## Names
 
-A token’s CSS name is its path joined with dashes: `color.text.muted` becomes `--color-text-muted`. Set [`prefix`](../reference/config#prefix) to add one, such as `--ds-color-text-muted`.
+A token’s CSS name is its path joined with dashes: `color.text.muted` becomes `--color-text-muted`. Set [`prefix`](/reference/config#prefix) to add one, such as `--ds-color-text-muted`.
 
-If you sync with Paper, follow the Tailwind 4 namespaces Paper uses (`color`, `font`, `font-weight`, `text`, `leading`, `tracking`, `spacing`, `radius`, `breakpoint`, `container`, `opacity`). deckle uses them to tell Paper which kind of token each one is: see [which tokens go to Paper](./paper-sync#which-tokens-go-to-paper).
+If you sync with Paper, follow the Tailwind 4 namespaces Paper uses (`color`, `font`, `font-weight`, `text`, `leading`, `tracking`, `spacing`, `radius`, `breakpoint`, `container`, `opacity`). deckle uses them to tell Paper which kind of token each one is: see [which tokens go to Paper](/guide/paper-sync#which-tokens-go-to-paper).
 
 ## Values
 
@@ -77,7 +80,7 @@ Any part of a value can be a reference: `"{color.text.default}"`. References sta
 
 ## Extensions
 
-deckle reads a few settings from `$extensions` under your reverse-domain key, set by [`extension`](../reference/config#extension) (`dev.deckle` by default):
+deckle reads a few settings from `$extensions` under your reverse-domain key, set by [`extension`](/reference/config#extension) (`dev.deckle` by default):
 
 ```json
 {
@@ -93,14 +96,14 @@ deckle reads a few settings from `$extensions` under your reverse-domain key, se
 
 | Key         | Effect                                                                                                                   |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------ |
-| `themeable` | `true` marks a token themes may change. See [Themes and contexts](./themes-and-contexts)                                 |
+| `themeable` | `true` marks a token themes may change. See [Themes and contexts](/guide/themes-and-contexts)                                 |
 | `unit`      | Writes a `number` with this unit: `-0.02em`                                                                              |
 | `scaledBy`  | Multiplies by another token: `calc(-0.02em * var(--font-heading-tightness))`. Give a token path or CSS name without `--` |
 | `paper`     | `false` keeps a token out of Paper; a Paper type such as `"spacing"` forces one                                          |
 
 ## Type roles
 
-Set [`typeRoles`](../reference/config#typeroles) and every group of the form `type.<role>` with `size`, `leading`, `weight` and `family` gets a `font` shorthand:
+Set [`typeRoles`](/reference/config#typeroles) and every group of the form `type.<role>` with `size`, `leading`, `weight` and `family` gets a `font` shorthand:
 
 ```css
 --type-body: var(--type-body-weight) var(--type-body-size)/var(--type-body-leading) var(--type-body-family);

@@ -1,4 +1,7 @@
-# API
+---
+title: API
+description: Everything the CLI does, available from JavaScript.
+---
 
 Everything the CLI does is available from JavaScript. The package is ESM only and ships its own types.
 
@@ -50,7 +53,7 @@ These are pure functions, with no Paper connection, so you can use them to build
 
 ### `plan(code, paper, lock, renamed?)`
 
-Each side is a `Map` from CSS name to `{ type, value, description? }`. Returns one `Step` per token, sorted by name. See the [table of step kinds](../guide/paper-sync#three-ways-to-compare).
+Each side is a `Map` from CSS name to `{ type, value, description? }`. Returns one `Step` per token, sorted by name. See the [table of step kinds](/guide/paper-sync#three-ways-to-compare).
 
 ```ts
 import { plan, norm } from 'deckle-tokens/sync';
@@ -85,8 +88,8 @@ const steps = plan(
 
 ## Contrast
 
-See [Contrast checks](../guide/contrast#in-your-tests).
+See [Contrast checks](/guide/contrast#in-your-tests).
 
 ## Lint and PostCSS
 
-See [Lint and PostCSS](../guide/lint-and-postcss).
+See [Lint and PostCSS](/guide/lint-and-postcss).

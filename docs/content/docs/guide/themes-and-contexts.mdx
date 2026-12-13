@@ -1,4 +1,7 @@
-# Themes and contexts
+---
+title: Themes and contexts
+description: Make themes reach every token that depends on them, and turn resolver modifiers into CSS blocks.
+---
 
 ## The problem with var()
 
@@ -51,7 +54,7 @@ Now a theme is one attribute and a few properties:
 <section data-theme style="--color-accent: #c2410c; --font-heading: Fraunces">…</section>
 ```
 
-The selector is `[data-theme]` unless you set [`themeable.selector`](../reference/config#themeable). `tokens.d.ts` exports a `ThemeableVar` type, so code that sets theme properties breaks at compile time if a token is renamed.
+The selector is `[data-theme]` unless you set [`themeable.selector`](/reference/config#themeable). `tokens.d.ts` exports a `ThemeableVar` type, so code that sets theme properties breaks at compile time if a token is renamed.
 
 ## Contexts from resolver modifiers
 
@@ -65,7 +68,7 @@ Each modifier in the resolver becomes a set of blocks, one per context:
 
 The first blocks set the tokens each context changes. The last re-declares everything that depends on them, so it resolves inside the element too. Put `data-mode="dark"` on any element, not only the root, and its subtree follows.
 
-The attribute is `data-<modifier>` unless you set [`modifiers`](../reference/config#modifiers):
+The attribute is `data-<modifier>` unless you set [`modifiers`](/reference/config#modifiers):
 
 ```ts
 modifiers: {
@@ -77,4 +80,4 @@ modifiers: {
 
 A context file may only change tokens that exist outside it. Each modifier is resolved with the others at their defaults.
 
-`tokens.json` records the resolved value of every changed token in each context under `contextValues`, keyed `mode=dark`. The [contrast checks](./contrast) use them.
+`tokens.json` records the resolved value of every changed token in each context under `contextValues`, keyed `mode=dark`. The [contrast checks](/guide/contrast) use them.

@@ -63,12 +63,12 @@
 		"build": "rm -rf dist && tsc -p tsconfig.build.json && chmod +x dist/cli.js",
 		"test": "vitest run",
 		"test:watch": "vitest",
-		"typecheck": "tsc -p tsconfig.json",
+		"typecheck": "tsc -p tsconfig.json && pnpm --filter deckle-tokens-docs typecheck",
 		"lint": "biome check .",
 		"lint:fix": "biome check --write .",
-		"docs:dev": "vitepress dev docs",
-		"docs:build": "vitepress build docs",
-		"docs:preview": "vitepress preview docs",
+		"docs:dev": "pnpm --filter deckle-tokens-docs dev",
+		"docs:build": "pnpm --filter deckle-tokens-docs build",
+		"docs:preview": "pnpm --filter deckle-tokens-docs preview",
 		"changeset": "changeset",
 		"version-packages": "changeset version && biome format --write package.json",
 		"release": "pnpm build && changeset publish",
@@ -118,7 +118,6 @@
 		"stylelint-declaration-strict-value": "^1.13.0",
 		"stylelint-value-no-unknown-custom-properties": "^7.0.0",
 		"typescript": "~5.9.3",
-		"vitepress": "^1.6.4",
 		"vitest": "^5.1.2"
 	}
 }

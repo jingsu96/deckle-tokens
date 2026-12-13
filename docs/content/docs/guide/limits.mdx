@@ -1,4 +1,7 @@
-# Limits
+---
+title: Limits
+description: What deckle and Paper can’t do yet.
+---
 
 ## What Paper can hold
 
@@ -18,7 +21,9 @@ A Paper token holds one value. deckle syncs the default context of each modifier
 
 ## The desktop app must be open
 
+<Callout type="warn">
 `deckle paper` talks to the MCP server inside the Paper desktop app, on the same machine. It can’t run in CI or against Paper on the web.
+</Callout>
 
 ## Values pulled from Paper
 
@@ -32,4 +37,4 @@ Each modifier is resolved on its own, with the other modifiers at their defaults
 
 ## Composite tokens
 
-`typography` composite tokens aren’t written as CSS yet. Use [type roles](./tokens#type-roles), which give the same `font` shorthand with each part as its own token.
+`typography` composite tokens aren’t written as CSS yet. Use [type roles](/guide/tokens#type-roles), which give the same `font` shorthand with each part as its own token.

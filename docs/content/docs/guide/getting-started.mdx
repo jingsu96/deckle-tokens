@@ -1,24 +1,35 @@
-# Getting started
+---
+title: Getting started
+description: Install deckle, build the starter token set and connect a Paper file.
+---
 
 You need Node 24 or later.
 
 ## Install
 
-::: code-group
+<Tabs items={['npm', 'pnpm', 'yarn']}>
+<Tab value="npm">
 
-```bash [npm]
+```bash
 npm install --save-dev deckle-tokens
 ```
 
-```bash [pnpm]
+</Tab>
+<Tab value="pnpm">
+
+```bash
 pnpm add --save-dev deckle-tokens
 ```
 
-```bash [yarn]
+</Tab>
+<Tab value="yarn">
+
+```bash
 yarn add --dev deckle-tokens
 ```
 
-:::
+</Tab>
+</Tabs>
 
 ## Start from the starter
 
@@ -40,9 +51,9 @@ tokens/
 
 The starter has about a hundred tokens, light and dark modes, a themeable accent colour, heading font and control radius, four type roles, and contrast pairs that pass in both modes.
 
-::: tip
-Already have DTCG token files? Skip `init`, write a `deckle.config.ts` that points at your resolver, and see [Adopting deckle](./adopting).
-:::
+<Callout type="info">
+Already have DTCG token files? Skip `init`, write a `deckle.config.ts` that points at your resolver, and see [Adopting deckle](/guide/adopting).
+</Callout>
 
 ## Build
 
@@ -109,23 +120,52 @@ element.style.color = token('color.text.muted');
 
 ## Connect Paper
 
-1. Open the Paper desktop app and the file you want to sync.
-2. Copy the file id into `paper.file` in `deckle.config.ts`.
-3. See what differs:
+<Steps>
+<Step>
+
+### Open the file in Paper
+
+Open the Paper desktop app and the file you want to sync.
+
+</Step>
+<Step>
+
+### Point the config at it
+
+Copy the file id into `paper.file` in `deckle.config.ts`.
+
+</Step>
+<Step>
+
+### See what differs
 
 ```bash
 npx deckle paper status
 ```
 
-4. Send the code’s tokens to Paper:
+</Step>
+<Step>
+
+### Send the code’s tokens to Paper
 
 ```bash
 npx deckle paper push
 ```
 
-Read [Syncing with Paper](./paper-sync) before your first push to a file that already has tokens.
+</Step>
+</Steps>
+
+<Callout type="warn">
+Read [Syncing with Paper](/guide/paper-sync) before your first push to a file that already has tokens.
+</Callout>
 
 ## Add the checks
 
-- [Lint your CSS](./lint-and-postcss) so it only uses tokens.
-- [Check contrast](./contrast) in every mode, at build time or in your tests.
+<Cards>
+	<Card title="Lint and PostCSS" href="/guide/lint-and-postcss">
+		Make CSS use tokens only, and expand custom media.
+	</Card>
+	<Card title="Contrast checks" href="/guide/contrast">
+		Check WCAG contrast in every mode, at build time or in your tests.
+	</Card>
+</Cards>

@@ -19,7 +19,9 @@ pnpm test
 | `pnpm lint`       | Runs Biome (format and lint)                                 |
 | `pnpm lint:fix`   | Fixes what Biome can                                         |
 | `pnpm build`      | Compiles `src` to `dist`                                     |
-| `pnpm docs:dev`   | Serves the docs site at http://localhost:5173/deckle-tokens/ |
+| `pnpm docs:dev`   | Serves the docs site with live reload at http://localhost:3000/deckle-tokens/ |
+| `pnpm docs:build` | Builds the docs as a static site in `docs/out`                |
+| `pnpm docs:preview` | Serves `docs/out` at http://localhost:3001/deckle-tokens/, as GitHub Pages will |
 
 The CLI runs straight from source on Node 24, which is handy while you work:
 
@@ -42,6 +44,16 @@ node src/cli.ts build --config starter/deckle.config.ts
 | `src/postcss.ts`      | The PostCSS preset                                                |
 | `src/cli.ts`          | The `deckle` command                                              |
 | `starter/`            | What `deckle init` copies, and the main test fixture              |
+
+## The docs site
+
+The docs are a [Fumadocs](https://www.fumadocs.dev) site in `docs/`: Next.js with a static export, served from GitHub Pages under `/deckle-tokens/`. It is its own private workspace package, so its dependencies never reach the published `deckle-tokens` package.
+
+- Pages are MDX files in `docs/content/docs`. Each starts with `title` and `description` front matter.
+- `meta.json` in each folder sets the sidebar order. `guide` and `reference` are root folders, shown as tabs.
+- Link between pages with site paths such as `/guide/paper-sync#push`; the base path is added for you.
+- Fumadocs components are available in every page without imports: `Callout`, `Tabs` and `Tab`, `Steps` and `Step`, `Cards` and `Card`. Code blocks get a copy button.
+- Search is built at build time into `/api/search` and runs in the browser.
 
 ## House style
 

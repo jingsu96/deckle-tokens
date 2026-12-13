@@ -36,8 +36,9 @@
 			"**",
 			"!**/dist",
 			"!**/node_modules",
-			"!docs/.vitepress/cache",
-			"!docs/.vitepress/dist",
+			"!docs/.next",
+			"!docs/out",
+			"!docs/next-env.d.ts",
 			"!**/pnpm-lock.yaml"
 		]
 	},
@@ -53,7 +54,17 @@
 			}
 		},
 		{
-			"includes": ["**/*.md"],
+			"includes": ["docs/**/*.tsx"],
+			"linter": {
+				"rules": {
+					"performance": {
+						"noImgElement": "off"
+					}
+				}
+			}
+		},
+		{
+			"includes": ["**/*.md", "**/*.mdx"],
 			"formatter": {
 				"enabled": false
 			}
