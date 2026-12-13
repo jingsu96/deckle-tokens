@@ -1,6 +1,6 @@
 {
 	"name": "deckle-tokens",
-	"version": "0.0.0",
+	"version": "0.1.0",
 	"description": "Build W3C DTCG 2025.10 design tokens into CSS, and keep them in step with Paper (paper.design) through its MCP server.",
 	"keywords": [
 		"design-tokens",
