@@ -1,0 +1,70 @@
+{
+	"color": {
+		"$type": "color",
+		"surface": {
+			"default": {
+				"$value": "{color.white}",
+				"$description": "Page background"
+			},
+			"raised": {
+				"$value": "{color.grey.50}",
+				"$description": "Cards and panels that sit above the page"
+			},
+			"inverse": {
+				"$value": "{color.grey.900}",
+				"$description": "Dark bands, tooltips and toasts"
+			}
+		},
+		"text": {
+			"default": {
+				"$value": "{color.grey.900}",
+				"$description": "Body text and headings"
+			},
+			"muted": {
+				"$value": "{color.grey.600}",
+				"$description": "Secondary text: captions, hints, metadata"
+			},
+			"inverse": {
+				"$value": "{color.white}",
+				"$description": "Text on the inverse surface"
+			},
+			"on-accent": {
+				"$value": "{color.white}",
+				"$description": "Text on the accent colour, such as a primary button label"
+			},
+			"danger": {
+				"$value": "{color.red.700}",
+				"$description": "Error messages and destructive labels"
+			}
+		},
+		"border": {
+			"subtle": {
+				"$value": "{color.grey.200}",
+				"$description": "Hairlines and dividers"
+			},
+			"field": {
+				"$value": "{color.grey.500}",
+				"$description": "Outlines of inputs: strong enough to see at 3:1"
+			}
+		},
+		"accent": {
+			"$value": "{color.indigo.600}",
+			"$description": "The brand colour: links, primary buttons and focus. Themes can change it.",
+			"$extensions": {
+				"com.example.tokens": {
+					"themeable": true
+				}
+			}
+		},
+		"action": {
+			"primary": {
+				"$value": "{color.accent}",
+				"$description": "Primary buttons"
+			}
+		},
+		"focus": {
+			"$value": "{color.accent}",
+			"$description": "Keyboard focus ring"
+		}
+	}
+}

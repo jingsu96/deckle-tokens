@@ -1,0 +1,29 @@
+{
+	"font": {
+		"$type": "fontFamily",
+		"inter": {
+			"$value": ["Inter", "system-ui", "sans-serif"]
+		},
+		"serif": {
+			"$value": ["Source Serif 4", "Georgia", "serif"]
+		},
+		"mono": {
+			"$value": ["JetBrains Mono", "ui-monospace", "monospace"]
+		}
+	},
+	"font-weight": {
+		"$type": "fontWeight",
+		"regular": {
+			"$value": 400
+		},
+		"medium": {
+			"$value": 500
+		},
+		"semibold": {
+			"$value": 600
+		},
+		"bold": {
+			"$value": 700
+		}
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"color": {
+		"$type": "color",
+		"text": {
+			"$value": "{color.ink}"
+		}
+	}
+}

@@ -1,0 +1,21 @@
+name: Idea
+description: Suggest something deckle could do
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like
+      description: How it could work. Example config or token files help.
+  - type: textarea
+    id: else
+    attributes:
+      label: Other ways round it
+      description: Anything you tried, or other tools that do this well.

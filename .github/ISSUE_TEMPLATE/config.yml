@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://jingsu96.github.io/deckle-tokens/
+    about: Guides, the config reference and the CLI reference.
+  - name: Report a security problem
+    url: https://github.com/jingsu96/deckle-tokens/security/advisories/new
+    about: Please report security problems privately, not as an issue.

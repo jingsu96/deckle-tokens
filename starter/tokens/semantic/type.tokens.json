@@ -1,0 +1,153 @@
+{
+	"font": {
+		"$type": "fontFamily",
+		"ui": {
+			"$value": "{font.inter}",
+			"$description": "Buttons, fields, menus: the interface itself"
+		},
+		"heading": {
+			"$value": "{font.inter}",
+			"$description": "Headings. Themes can change it.",
+			"$extensions": {
+				"com.example.tokens": {
+					"themeable": true
+				}
+			}
+		},
+		"reading": {
+			"$value": "{font.serif}",
+			"$description": "Long-form text"
+		},
+		"code": {
+			"$value": "{font.mono}",
+			"$description": "Code and tabular figures"
+		}
+	},
+	"type": {
+		"$description": "Type roles. Use font: var(--type-<role>) and letter-spacing: var(--type-<role>-tracking).",
+		"small": {
+			"size": {
+				"$type": "dimension",
+				"$value": "{text.sm}"
+			},
+			"leading": {
+				"$type": "dimension",
+				"$value": {
+					"value": 20,
+					"unit": "px"
+				}
+			},
+			"weight": {
+				"$type": "fontWeight",
+				"$value": "{font-weight.regular}"
+			},
+			"family": {
+				"$type": "fontFamily",
+				"$value": "{font.ui}"
+			},
+			"tracking": {
+				"$type": "number",
+				"$value": 0,
+				"$extensions": {
+					"com.example.tokens": {
+						"unit": "em"
+					}
+				}
+			},
+			"$description": "Captions, notes and dates"
+		},
+		"body": {
+			"size": {
+				"$type": "dimension",
+				"$value": "{text.base}"
+			},
+			"leading": {
+				"$type": "dimension",
+				"$value": {
+					"value": 24,
+					"unit": "px"
+				}
+			},
+			"weight": {
+				"$type": "fontWeight",
+				"$value": "{font-weight.regular}"
+			},
+			"family": {
+				"$type": "fontFamily",
+				"$value": "{font.ui}"
+			},
+			"tracking": {
+				"$type": "number",
+				"$value": 0,
+				"$extensions": {
+					"com.example.tokens": {
+						"unit": "em"
+					}
+				}
+			},
+			"$description": "Running text in the interface"
+		},
+		"heading": {
+			"size": {
+				"$type": "dimension",
+				"$value": "{text.2xl}"
+			},
+			"leading": {
+				"$type": "dimension",
+				"$value": {
+					"value": 32,
+					"unit": "px"
+				}
+			},
+			"weight": {
+				"$type": "fontWeight",
+				"$value": "{font-weight.semibold}"
+			},
+			"family": {
+				"$type": "fontFamily",
+				"$value": "{font.heading}"
+			},
+			"tracking": {
+				"$type": "number",
+				"$value": -0.01,
+				"$extensions": {
+					"com.example.tokens": {
+						"unit": "em"
+					}
+				}
+			},
+			"$description": "Section headings"
+		},
+		"title": {
+			"size": {
+				"$type": "dimension",
+				"$value": "{text.4xl}"
+			},
+			"leading": {
+				"$type": "dimension",
+				"$value": {
+					"value": 40,
+					"unit": "px"
+				}
+			},
+			"weight": {
+				"$type": "fontWeight",
+				"$value": "{font-weight.bold}"
+			},
+			"family": {
+				"$type": "fontFamily",
+				"$value": "{font.heading}"
+			},
+			"tracking": {
+				"$type": "number",
+				"$value": -0.02,
+				"$extensions": {
+					"com.example.tokens": {
+						"unit": "em"
+					}
+				}
+			},
+			"$description": "Page titles"
+		}
+	}
+}

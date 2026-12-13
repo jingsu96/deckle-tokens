@@ -1,0 +1,54 @@
+name: Bug report
+description: Something deckle does that it shouldn’t, or doesn’t do that it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time. A small token file that shows the problem helps more than anything else.
+  - type: input
+    id: version
+    attributes:
+      label: deckle-tokens version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node version
+      placeholder: 24.x
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - deckle build
+        - deckle paper (status, push or pull)
+        - deckle init
+        - stylelint config
+        - postcss preset
+        - contrast helper
+        - docs
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran, what you expected, and what you got. Paste the output.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: tokens
+    attributes:
+      label: Tokens and config
+      description: The smallest token file and deckle.config.ts that show it. Leave out anything private.
+      render: json
+  - type: input
+    id: paper
+    attributes:
+      label: Paper desktop version
+      description: Only for paper commands.

@@ -1,0 +1,183 @@
+{
+	"color": {
+		"$type": "color",
+		"ink": {
+			"$value": {
+				"colorSpace": "srgb",
+				"components": [0.0863, 0.0941, 0.1137],
+				"hex": "#16181d"
+			}
+		},
+		"paper": {
+			"$value": {
+				"colorSpace": "srgb",
+				"components": [0.9922, 0.9882, 0.9725],
+				"hex": "#fdfcf8"
+			}
+		},
+		"veil": {
+			"$value": {
+				"colorSpace": "srgb",
+				"components": [0.0, 0.0, 0.0],
+				"hex": "#000000",
+				"alpha": 0.5
+			}
+		},
+		"clear": {
+			"$value": {
+				"colorSpace": "srgb",
+				"components": [1.0, 1.0, 1.0],
+				"hex": "#ffffff",
+				"alpha": 0
+			}
+		},
+		"wide-gamut": {
+			"$value": {
+				"colorSpace": "display-p3",
+				"components": [1, 0, 0],
+				"hex": "#ff0000"
+			}
+		}
+	},
+	"space": {
+		"$type": "dimension",
+		"gutter": {
+			"$value": {
+				"value": 20,
+				"unit": "px"
+			}
+		},
+		"icon": {
+			"$value": {
+				"value": 18,
+				"unit": "px"
+			}
+		}
+	},
+	"size": {
+		"$type": "dimension",
+		"hidden": {
+			"$value": {
+				"value": 3,
+				"unit": "px"
+			},
+			"$extensions": {
+				"org.example": {
+					"paper": false
+				}
+			}
+		}
+	},
+	"weight": {
+		"$type": "fontWeight",
+		"body": {
+			"$value": 400
+		}
+	},
+	"tightness": {
+		"$type": "number",
+		"$value": 1,
+		"$extensions": {
+			"org.example": {
+				"themeable": true
+			}
+		}
+	},
+	"tracking": {
+		"$type": "number",
+		"tight": {
+			"$value": -0.02,
+			"$extensions": {
+				"org.example": {
+					"unit": "em",
+					"scaledBy": "tightness"
+				}
+			}
+		}
+	},
+	"line": {
+		"$type": "border",
+		"hair": {
+			"$value": {
+				"color": "{color.ink}",
+				"width": {
+					"value": 1,
+					"unit": "px"
+				},
+				"style": "solid"
+			}
+		}
+	},
+	"move": {
+		"$type": "transition",
+		"in": {
+			"$value": {
+				"duration": {
+					"value": 200,
+					"unit": "ms"
+				},
+				"delay": {
+					"value": 0,
+					"unit": "ms"
+				},
+				"timingFunction": [0.2, 0, 0, 1]
+			}
+		}
+	},
+	"lift": {
+		"$type": "shadow",
+		"$value": [
+			{
+				"color": "{color.veil}",
+				"offsetX": {
+					"value": 0,
+					"unit": "px"
+				},
+				"offsetY": {
+					"value": 1,
+					"unit": "px"
+				},
+				"blur": {
+					"value": 2,
+					"unit": "px"
+				},
+				"spread": {
+					"value": 0,
+					"unit": "px"
+				}
+			},
+			{
+				"color": "{color.veil}",
+				"offsetX": {
+					"value": 0,
+					"unit": "px"
+				},
+				"offsetY": {
+					"value": 4,
+					"unit": "px"
+				},
+				"blur": {
+					"value": 8,
+					"unit": "px"
+				},
+				"spread": {
+					"value": -2,
+					"unit": "px"
+				},
+				"inset": true
+			}
+		]
+	},
+	"gap": {
+		"$type": "dimension",
+		"$value": {
+			"value": 6,
+			"unit": "px"
+		},
+		"$extensions": {
+			"org.example": {
+				"paper": "spacing"
+			}
+		}
+	}
+}

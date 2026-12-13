@@ -1,0 +1,124 @@
+{
+	"name": "deckle-tokens",
+	"version": "0.0.0",
+	"description": "Build W3C DTCG 2025.10 design tokens into CSS, and keep them in step with Paper (paper.design) through its MCP server.",
+	"keywords": [
+		"design-tokens",
+		"dtcg",
+		"w3c",
+		"style-dictionary",
+		"paper",
+		"paper.design",
+		"mcp",
+		"css-variables",
+		"stylelint",
+		"postcss",
+		"design-system"
+	],
+	"homepage": "https://jingsu96.github.io/deckle-tokens/",
+	"bugs": "https://github.com/jingsu96/deckle-tokens/issues",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/jingsu96/deckle-tokens.git"
+	},
+	"license": "MIT",
+	"author": "Jing Su (https://github.com/jingsu96)",
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		},
+		"./contrast": {
+			"types": "./dist/contrast.d.ts",
+			"default": "./dist/contrast.js"
+		},
+		"./postcss": {
+			"types": "./dist/postcss.d.ts",
+			"default": "./dist/postcss.js"
+		},
+		"./stylelint": {
+			"types": "./dist/stylelint.d.ts",
+			"default": "./dist/stylelint.js"
+		},
+		"./sync": {
+			"types": "./dist/sync.d.ts",
+			"default": "./dist/sync.js"
+		},
+		"./package.json": "./package.json"
+	},
+	"bin": {
+		"deckle": "./dist/cli.js"
+	},
+	"files": [
+		"dist",
+		"starter"
+	],
+	"engines": {
+		"node": ">=24"
+	},
+	"packageManager": "pnpm@11.24.0",
+	"scripts": {
+		"build": "rm -rf dist && tsc -p tsconfig.build.json && chmod +x dist/cli.js",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"typecheck": "tsc -p tsconfig.json",
+		"lint": "biome check .",
+		"lint:fix": "biome check --write .",
+		"docs:dev": "vitepress dev docs",
+		"docs:build": "vitepress build docs",
+		"docs:preview": "vitepress preview docs",
+		"changeset": "changeset",
+		"version-packages": "changeset version && biome format --write package.json",
+		"release": "pnpm build && changeset publish",
+		"prepublishOnly": "pnpm build"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.32.2",
+		"style-dictionary": "^5.8.0"
+	},
+	"peerDependencies": {
+		"@csstools/postcss-global-data": ">=4",
+		"postcss": ">=8.4",
+		"postcss-custom-media": ">=12",
+		"stylelint": ">=16",
+		"stylelint-declaration-strict-value": ">=1.10",
+		"stylelint-value-no-unknown-custom-properties": ">=6"
+	},
+	"peerDependenciesMeta": {
+		"@csstools/postcss-global-data": {
+			"optional": true
+		},
+		"postcss": {
+			"optional": true
+		},
+		"postcss-custom-media": {
+			"optional": true
+		},
+		"stylelint": {
+			"optional": true
+		},
+		"stylelint-declaration-strict-value": {
+			"optional": true
+		},
+		"stylelint-value-no-unknown-custom-properties": {
+			"optional": true
+		}
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.11",
+		"@changesets/changelog-github": "^2.0.1",
+		"@changesets/cli": "^3.2.0",
+		"@csstools/postcss-global-data": "^4.0.0",
+		"@types/node": "^24.0.0",
+		"postcss": "^8.5.35",
+		"postcss-custom-media": "^12.0.4",
+		"stylelint": "^18.2.0",
+		"stylelint-declaration-strict-value": "^1.13.0",
+		"stylelint-value-no-unknown-custom-properties": "^7.0.0",
+		"typescript": "~5.9.3",
+		"vitepress": "^1.6.4",
+		"vitest": "^5.1.2"
+	}
+}

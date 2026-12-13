@@ -1,0 +1,15 @@
+{
+	"color": {
+		"$type": "color",
+		"ink": {
+			"$value": {
+				"colorSpace": "srgb",
+				"components": [0.0667, 0.0667, 0.0667],
+				"hex": "#111111"
+			}
+		},
+		"also-ink": {
+			"$value": "{color.ink}"
+		}
+	}
+}

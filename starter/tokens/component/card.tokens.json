@@ -1,0 +1,20 @@
+{
+	"card": {
+		"background": {
+			"$type": "color",
+			"$value": "{color.surface.raised}"
+		},
+		"radius": {
+			"$type": "dimension",
+			"$value": "{radius.card}"
+		},
+		"shadow": {
+			"$type": "shadow",
+			"$value": "{elevation.raised}"
+		},
+		"padding": {
+			"$type": "dimension",
+			"$value": "{spacing.6}"
+		}
+	}
+}

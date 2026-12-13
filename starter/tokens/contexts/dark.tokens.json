@@ -1,0 +1,50 @@
+{
+	"color": {
+		"surface": {
+			"default": {
+				"$type": "color",
+				"$value": "{color.grey.950}"
+			},
+			"raised": {
+				"$type": "color",
+				"$value": "{color.grey.900}"
+			},
+			"inverse": {
+				"$type": "color",
+				"$value": "{color.grey.50}"
+			}
+		},
+		"text": {
+			"default": {
+				"$type": "color",
+				"$value": "{color.grey.50}"
+			},
+			"muted": {
+				"$type": "color",
+				"$value": "{color.grey.300}"
+			},
+			"inverse": {
+				"$type": "color",
+				"$value": "{color.grey.900}"
+			},
+			"on-accent": {
+				"$type": "color",
+				"$value": "{color.grey.950}"
+			},
+			"danger": {
+				"$type": "color",
+				"$value": "{color.red.400}"
+			}
+		},
+		"border": {
+			"subtle": {
+				"$type": "color",
+				"$value": "{color.grey.800}"
+			}
+		},
+		"accent": {
+			"$type": "color",
+			"$value": "{color.indigo.400}"
+		}
+	}
+}

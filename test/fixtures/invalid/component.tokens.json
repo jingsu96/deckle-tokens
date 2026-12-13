@@ -1,0 +1,8 @@
+{
+	"badge": {
+		"text": {
+			"$type": "color",
+			"$value": "{color.ink}"
+		}
+	}
+}

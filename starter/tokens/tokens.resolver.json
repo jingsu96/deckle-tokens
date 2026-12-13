@@ -1,0 +1,78 @@
+{
+	"$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+	"name": "Example",
+	"version": "2025.10",
+	"description": "A small starter token set. Base holds raw values, semantic says what each is for, component tokens tune one component.",
+	"sets": {
+		"base": {
+			"description": "Raw palette and scales",
+			"sources": [
+				{
+					"$ref": "base/color.tokens.json"
+				},
+				{
+					"$ref": "base/size.tokens.json"
+				},
+				{
+					"$ref": "base/font.tokens.json"
+				},
+				{
+					"$ref": "base/effect.tokens.json"
+				}
+			]
+		},
+		"semantic": {
+			"description": "What each value is for",
+			"sources": [
+				{
+					"$ref": "semantic/color.tokens.json"
+				},
+				{
+					"$ref": "semantic/type.tokens.json"
+				},
+				{
+					"$ref": "semantic/shape.tokens.json"
+				}
+			]
+		},
+		"component": {
+			"description": "Values that belong to one component",
+			"sources": [
+				{
+					"$ref": "component/button.tokens.json"
+				},
+				{
+					"$ref": "component/card.tokens.json"
+				}
+			]
+		}
+	},
+	"modifiers": {
+		"mode": {
+			"description": "Light or dark. In CSS: data-mode=\"dark\".",
+			"contexts": {
+				"light": [],
+				"dark": [
+					{
+						"$ref": "contexts/dark.tokens.json"
+					}
+				]
+			},
+			"default": "light"
+		}
+	},
+	"resolutionOrder": [
+		{
+			"$ref": "#/sets/base"
+		},
+		{
+			"$ref": "#/sets/semantic"
+		},
+		{
+			"$ref": "#/sets/component"
+		},
+		{
+			"$ref": "#/modifiers/mode"
+		}
+	]
+}

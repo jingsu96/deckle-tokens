@@ -1,0 +1,33 @@
+{
+	"version": "2025.10",
+	"sets": {
+		"core": {
+			"sources": [
+				{
+					"$ref": "core.tokens.json"
+				}
+			]
+		}
+	},
+	"modifiers": {
+		"medium": {
+			"contexts": {
+				"screen": [],
+				"print": [
+					{
+						"$ref": "contexts/print.tokens.json"
+					}
+				]
+			},
+			"default": "screen"
+		}
+	},
+	"resolutionOrder": [
+		{
+			"$ref": "#/sets/core"
+		},
+		{
+			"$ref": "#/modifiers/medium"
+		}
+	]
+}

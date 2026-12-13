@@ -1,0 +1,177 @@
+{
+	"spacing": {
+		"$type": "dimension",
+		"$description": "Space scale: the number times 4px",
+		"1": {
+			"$value": {
+				"value": 4,
+				"unit": "px"
+			}
+		},
+		"2": {
+			"$value": {
+				"value": 8,
+				"unit": "px"
+			}
+		},
+		"3": {
+			"$value": {
+				"value": 12,
+				"unit": "px"
+			}
+		},
+		"4": {
+			"$value": {
+				"value": 16,
+				"unit": "px"
+			}
+		},
+		"6": {
+			"$value": {
+				"value": 24,
+				"unit": "px"
+			}
+		},
+		"8": {
+			"$value": {
+				"value": 32,
+				"unit": "px"
+			}
+		},
+		"12": {
+			"$value": {
+				"value": 48,
+				"unit": "px"
+			}
+		}
+	},
+	"radius": {
+		"$type": "dimension",
+		"sm": {
+			"$value": {
+				"value": 4,
+				"unit": "px"
+			}
+		},
+		"md": {
+			"$value": {
+				"value": 8,
+				"unit": "px"
+			}
+		},
+		"lg": {
+			"$value": {
+				"value": 12,
+				"unit": "px"
+			}
+		},
+		"full": {
+			"$value": {
+				"value": 9999,
+				"unit": "px"
+			}
+		}
+	},
+	"text": {
+		"$type": "dimension",
+		"xs": {
+			"$value": {
+				"value": 12,
+				"unit": "px"
+			}
+		},
+		"sm": {
+			"$value": {
+				"value": 14,
+				"unit": "px"
+			}
+		},
+		"base": {
+			"$value": {
+				"value": 16,
+				"unit": "px"
+			}
+		},
+		"lg": {
+			"$value": {
+				"value": 18,
+				"unit": "px"
+			}
+		},
+		"xl": {
+			"$value": {
+				"value": 20,
+				"unit": "px"
+			}
+		},
+		"2xl": {
+			"$value": {
+				"value": 24,
+				"unit": "px"
+			}
+		},
+		"3xl": {
+			"$value": {
+				"value": 30,
+				"unit": "px"
+			}
+		},
+		"4xl": {
+			"$value": {
+				"value": 36,
+				"unit": "px"
+			}
+		}
+	},
+	"border": {
+		"$type": "dimension",
+		"1": {
+			"$value": {
+				"value": 1,
+				"unit": "px"
+			}
+		},
+		"2": {
+			"$value": {
+				"value": 2,
+				"unit": "px"
+			}
+		}
+	},
+	"breakpoint": {
+		"$type": "dimension",
+		"sm": {
+			"$value": {
+				"value": 640,
+				"unit": "px"
+			}
+		},
+		"md": {
+			"$value": {
+				"value": 768,
+				"unit": "px"
+			}
+		},
+		"lg": {
+			"$value": {
+				"value": 1024,
+				"unit": "px"
+			}
+		}
+	},
+	"container": {
+		"$type": "dimension",
+		"prose": {
+			"$value": {
+				"value": 680,
+				"unit": "px"
+			}
+		}
+	},
+	"opacity": {
+		"$type": "number",
+		"50": {
+			"$value": 0.5
+		}
+	}
+}

@@ -1,0 +1,58 @@
+{
+	"duration": {
+		"$type": "duration",
+		"fast": {
+			"$value": {
+				"value": 120,
+				"unit": "ms"
+			}
+		},
+		"base": {
+			"$value": {
+				"value": 200,
+				"unit": "ms"
+			}
+		}
+	},
+	"ease": {
+		"$type": "cubicBezier",
+		"out": {
+			"$value": [0.2, 0, 0, 1]
+		}
+	},
+	"shadow": {
+		"$type": "shadow",
+		"sm": {
+			"$value": {
+				"color": {
+					"colorSpace": "srgb",
+					"components": [0.0588, 0.0627, 0.0706],
+					"hex": "#0f1012",
+					"alpha": 0.12
+				},
+				"offsetX": {
+					"value": 0,
+					"unit": "px"
+				},
+				"offsetY": {
+					"value": 1,
+					"unit": "px"
+				},
+				"blur": {
+					"value": 3,
+					"unit": "px"
+				},
+				"spread": {
+					"value": 0,
+					"unit": "px"
+				}
+			}
+		}
+	},
+	"layer": {
+		"$type": "number",
+		"overlay": {
+			"$value": 100
+		}
+	}
+}

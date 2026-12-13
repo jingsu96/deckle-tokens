@@ -1,0 +1,37 @@
+{
+	"version": "2025.10",
+	"sets": {
+		"base": {
+			"sources": [
+				{
+					"$ref": "base.tokens.json"
+				}
+			]
+		},
+		"semantic": {
+			"sources": [
+				{
+					"$ref": "semantic.tokens.json"
+				}
+			]
+		},
+		"component": {
+			"sources": [
+				{
+					"$ref": "component.tokens.json"
+				}
+			]
+		}
+	},
+	"resolutionOrder": [
+		{
+			"$ref": "#/sets/base"
+		},
+		{
+			"$ref": "#/sets/semantic"
+		},
+		{
+			"$ref": "#/sets/component"
+		}
+	]
+}
