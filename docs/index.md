@@ -1,24 +1,25 @@
 ---
-
 layout: home
 
 hero:
-name: deckle
-text: Design tokens, built and kept in step with Paper
-tagline: W3C DTCG 2025.10 tokens become CSS variables, typed JavaScript and a manifest. A three-way sync keeps them agreeing with your Paper file.
-image:
-src: /logo.svg
-alt: ''
-actions: - theme: brand
-text: Get started
-link: /guide/getting-started - theme: alt
-text: Why deckle
-link: /guide/why - theme: alt
-text: View on GitHub
-link: https://github.com/jingsu96/deckle-tokens
+  name: deckle
+  text: Design tokens, built and kept in step with Paper
+  tagline: W3C DTCG 2025.10 tokens become CSS variables, typed JavaScript and a manifest. A three-way sync keeps them agreeing with your Paper file.
+  image:
+    src: /logo.svg
+    alt: ''
+  actions:
+    - theme: brand
+      text: Get started
+      link: /guide/getting-started
+    - theme: alt
+      text: Why deckle
+      link: /guide/why
+    - theme: alt
+      text: View on GitHub
+      link: https://github.com/jingsu96/deckle-tokens
 
 features:
-
 - title: The W3C format, as written
   details: Token files follow the Design Tokens Format Module 2025.10 and its Resolver Module. Style Dictionary 5 parses them and checks every reference.
 - title: CSS that follows themes
