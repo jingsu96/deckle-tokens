@@ -111,13 +111,13 @@
 		"@changesets/changelog-github": "^2.0.1",
 		"@changesets/cli": "^3.2.0",
 		"@csstools/postcss-global-data": "^4.0.0",
-		"@types/node": "^24.0.0",
+		"@types/node": "^26.6.12",
 		"postcss": "^8.5.35",
 		"postcss-custom-media": "^12.0.4",
 		"stylelint": "^18.2.0",
 		"stylelint-declaration-strict-value": "^1.13.0",
 		"stylelint-value-no-unknown-custom-properties": "^7.0.0",
-		"typescript": "~5.9.3",
+		"typescript": "~7.0.2",
 		"vitest": "^5.1.2"
 	}
 }
