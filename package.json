@@ -76,7 +76,7 @@
 	},
 	"dependencies": {
 		"@modelcontextprotocol/sdk": "^1.32.2",
-		"style-dictionary": "^5.8.0"
+		"style-dictionary": "^5.8.1"
 	},
 	"peerDependencies": {
 		"@csstools/postcss-global-data": ">=4",
